@@ -1,0 +1,16 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send Marek a short AUBE status update (current progress, risks, and recommendations). | You (Project Manager) | Before the management committee meeting on 13 December 2026 at 9:00 AM |
+| Confirm whether the client accepts 1,500 units for launch or 1,800 units total, with 300 delivered separately after launch. | You (Project Manager) | By 15 December 2026 |
+| Book the transport for the globe delivery and secure the carrier slot after receiving quantity confirmation. | Aiko Nguyen | By 15 December 2026 |
+| Send Helena a firm answer on quantities: 1,500 for the launch; 2,000 is not possible; up to 1,800 only if 300 extra globes are delivered separately after the launch. | You (Project Manager) | As soon as possible |
+| Hold the reassurance call with Helena Brandt. | You (Project Manager) | Within the next few days |
+| Send the matt brass renders of the 3 lamps to Helena. | Sofia Reyes | 14 December 2026 |
+| Produce the 3 matt brass prototypes. | Thomas Petit | 20 December 2026 |
+| Present the 3 matt brass prototypes to Helena after production. | You (Project Manager) | After the prototypes are ready |
+| Prepare the AUBE packaging files with the new Bazar Betelgeuse logo. | Sofia Reyes | To be confirmed with Helena |
+| Clarify with Helena when the packaging files are needed and whether her approval is required before printing, then reply to Sofia. | You (Project Manager) | As soon as possible |
+| Deliver the 1,500 globes to the Light City site. | Kofi Mensah (Santraginus Glass) | 1 January 2027 |
+| Assemble the lamps and transport them to the Bazar Betelgeuse warehouses. | Thomas Petit | 18 January 2027 |
+| Deliver the 300 extra globes, if the client accepts the separate delivery. | Kofi Mensah (Santraginus Glass) | 8 January 2027 |
+| Produce and deliver the 300 additional lamps, if the client accepts the separate delivery. | Thomas Petit | 29 January 2027 |
